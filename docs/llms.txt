@@ -1,0 +1,7 @@
+# Guardwright
+
+> Guardwright logs and limits what your AI agent does through MCP: allow/deny tools, block dangerous arguments, redact secrets, audit report. Free and open source, Pro $29.
+
+- Source and install: https://github.com/operatorkitshq/guardwright
+- Quick start: npx -y github:operatorkitshq/guardwright wrap
+- Pro ($29 lifetime): https://buy.polar.sh/polar_cl_cxByzJq7voHr8MVjYKfcsEs5IjomKZPinnFcC1Hrm4Q
