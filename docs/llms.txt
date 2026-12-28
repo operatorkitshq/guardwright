@@ -5,3 +5,12 @@
 - Source and install: https://github.com/operatorkitshq/guardwright
 - Quick start: npx -y github:operatorkitshq/guardwright wrap
 - Pro ($29 lifetime): https://buy.polar.sh/polar_cl_cxByzJq7voHr8MVjYKfcsEs5IjomKZPinnFcC1Hrm4Q
+
+## Guides
+- [Securing MCP servers in Claude Desktop](https://operatorkitshq.github.io/guardwright/guides/claude-desktop-mcp-security/): Practical steps to make MCP servers in Claude Desktop safer: least privilege, deny destructive tools, block dangerous arguments, keep a log of every tool call.
+- [Claude Code permissions and MCP guardrails, side by side](https://operatorkitshq.github.io/guardwright/guides/claude-code-mcp-permissions/): Claude Code's permission rules and hooks control its built-in tools. MCP servers need their own guardrail and audit log. How to combine both.
+- [Making Cursor's MCP servers safer](https://operatorkitshq.github.io/guardwright/guides/cursor-mcp-security/): How to see and limit what Cursor's agent does through MCP servers: deny risky tools, block dangerous arguments, and keep a local audit log.
+- [Prompt injection through MCP, and what actually stops it](https://operatorkitshq.github.io/guardwright/guides/mcp-prompt-injection/): Prompt injection through MCP tools explained with examples, and the controls that still work when the model is fooled: deny lists, argument checks, logs.
+- [An audit trail for AI agents that passes a security review](https://operatorkitshq.github.io/guardwright/guides/ai-agent-audit-trail-soc2/): Which fields an AI agent audit log needs, how long to keep it and how to make it tamper-evident, for SOC 2, ISO 27001 and client security questionnaires.
+- [Stop an AI agent from deleting your files](https://operatorkitshq.github.io/guardwright/guides/stop-ai-agent-deleting-files/): Concrete ways to stop Claude, Cursor and other AI agents from deleting files, wiping folders or force-pushing: scope, deny tools, block arguments, back up.
+- [Rate limits for MCP tool calls](https://operatorkitshq.github.io/guardwright/guides/mcp-rate-limit/): Why AI agents loop on MCP tools, what it costs, and how to cap tool calls per minute and per session for Claude, Cursor and any MCP client.
