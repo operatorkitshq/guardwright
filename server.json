@@ -3,7 +3,20 @@
   "name": "io.github.operatorkitshq/guardwright",
   "title": "Guardwright",
   "description": "Guardrail for AI agents: log, allow/deny and rate-limit every MCP tool call; read the audit log.",
-  "repository": { "url": "https://github.com/operatorkitshq/guardwright", "source": "github" },
+  "repository": {
+    "url": "https://github.com/operatorkitshq/guardwright",
+    "source": "github"
+  },
   "version": "1.0.0",
-  "websiteUrl": "https://github.com/operatorkitshq/guardwright"
+  "websiteUrl": "https://operatorkitshq.github.io/guardwright/",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/operatorkitshq/guardwright/releases/download/v1.0.0/guardwright.mcpb",
+      "fileSha256": "08e24aea956967498a1749586596dff5866ddfcedb3818ba4cb9c2bf1af3f00b",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
 }
