@@ -1,0 +1,16 @@
+{
+  "name": "guardwright",
+  "version": "1.0.0",
+  "description": "Log and limit what your AI agent does through MCP. A local proxy in front of any MCP server: allow/deny tools, block dangerous arguments, rate limits, secret redaction, tamper-evident audit log.",
+  "type": "module",
+  "bin": { "guardwright": "src/cli.js" },
+  "files": ["src", "examples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["mcp", "model-context-protocol", "guardrail", "audit-log", "ai-agent", "claude", "cursor", "security", "ai-act", "proxy"],
+  "license": "MIT",
+  "author": "Operator Kits",
+  "homepage": "https://github.com/operatorkitshq/guardwright",
+  "repository": { "type": "git", "url": "git+https://github.com/operatorkitshq/guardwright.git" },
+  "mcpName": "io.github.operatorkitshq/guardwright"
+}

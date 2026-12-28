@@ -1,0 +1,14 @@
+{
+  "default": {
+    "allow": ["*"],
+    "deny": [],
+    "maxCallsPerMinute": 30,
+    "maxCallsPerSession": 500
+  },
+  "servers": {
+    "filesystem": { "deny": ["write_file", "edit_file", "move_file", "delete_*"] },
+    "github": { "deny": ["delete_*", "merge_pull_request", "push_files"] },
+    "postgres": { "allow": ["query"], "blockArgs": ["\\b(INSERT|UPDATE|DELETE|ALTER|GRANT)\\b"] },
+    "shell": { "blockArgs": ["\\bsudo\\b", "\\bssh\\b", "\\.env\\b"] }
+  }
+}
