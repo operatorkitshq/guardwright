@@ -1,5 +1,8 @@
 # Guardwright
 
+[![Guardwright MCP server](https://glama.ai/mcp/servers/operatorkitshq/guardwright/badges/score.svg)](https://glama.ai/mcp/servers/operatorkitshq/guardwright)
+
+
 **Log and limit what your AI agent does through MCP.**
 
 Guardwright is a small local proxy that sits between your AI client (Claude Desktop, Claude Code, Cursor, any MCP client) and each MCP server. Every tool call goes through it:
@@ -111,3 +114,7 @@ Set `GUARDWRIGHT_HOME` to keep policy and logs somewhere other than `~/.guardwri
 ## License
 
 MIT. Made by [Operator Kits](https://github.com/operatorkitshq). Questions: operatorkits.app@proton.me
+
+## Try it on Glama
+
+Browse the tools and quality score on the [Glama listing](https://glama.ai/mcp/servers/operatorkitshq/guardwright), or test it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
